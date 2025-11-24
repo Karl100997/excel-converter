@@ -62,10 +62,22 @@ class ExcelModule:
 
 
 
+
+
+
+
+
+
+
+
+
     # eto lang yung public methods single_file() at in_folder()
     def single_file(self, file_path: Union[str, Path], dest_path: Optional[Union[str, Path]] = None, fmt: str = ".xlsx") -> None:
         """Convert a single Excel file to the desired format."""
         self._convert_file(file_path, dest_path, fmt)
+
+
+
 
 
     def in_folder(self, folder_path: Union[str, Path], dest_path: Optional[Union[str, Path]] = None, fmt: str = ".xlsx") -> None:
@@ -77,6 +89,14 @@ class ExcelModule:
         for f in folder.iterdir():
             if f.is_file() and f.suffix in [".xlsx", ".xls"]:
                 self._convert_file(f, dest_path, fmt)
+
+
+
+
+
+
+
+
 
 
 
